@@ -3,7 +3,7 @@ Welcome to the sunsistemo wiki!
 ---------
 12-10-2015
 ---------
-- Looked at adding a [softening length](http://www.scholarpedia.org/article/N-body_simulations_%28gravitational%29#Introduction) to help against the acceleration blowing up when planets get very close. This didn't help because the smallest distances between the bodies (in config with many random bodies) was on the order of 0.1, while the added epsilon should be much smaller, around 1E-13. No softening length was added because it also alters the dynamics.
+- Looked at adding a [softening length](http://www.scholarpedia.org/article/N-body_simulations_%28gravitational%29#Introduction) to help against the acceleration blowing up when planets get very close. This didn't help in our case because the smallest distances between the bodies (in config with many random bodies) was on the order of 0.1, while the added epsilon should be much smaller, around 1E-13. No softening length was added because it also alters the dynamics.
 
 ---------
 7-10-2015
