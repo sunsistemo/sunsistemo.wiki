@@ -3,6 +3,20 @@ Welcome to the sunsistemo wiki!
 ---------
 12-10-2015
 ---------
+* Added initial conditions of the solar system. The values are at 00:00:00 on January 1st 1970. The data is from [NASA](http://ssd.jpl.nasa.gov/horizons.cgi) with the settings: 
+```
+Ephemeris Type [change] :  	VECTORS
+Target Body [change] :  	Pluto (134340) [999]
+Coordinate Origin [change] :  	Sun (body center) [500@10]
+Time Span [change] :  	Start=1970-01-01, Stop=1970-01-02, Step=1 h
+Table Settings [change] :  	output units=KM-S; quantities code=2
+Display/Output [change] :  	default (formatted HTML)
+```
+The masses and radii of the celestial bodies are from their wikipedia pages.
+
+---------
+12-10-2015
+---------
 - Looked at adding a [softening length](http://www.scholarpedia.org/article/N-body_simulations_%28gravitational%29#Introduction) to help against the acceleration blowing up when planets get very close. This didn't help in our case because the smallest distances between the bodies (in config with many random bodies) was on the order of 0.1, while the added epsilon should be much smaller, around 1E-13. No softening length was added because it also alters the dynamics.
 
 ---------
