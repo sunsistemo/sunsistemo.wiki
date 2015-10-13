@@ -12,6 +12,7 @@ Time Span [change] :  	Start=1970-01-01, Stop=1970-01-02, Step=1 h
 Table Settings [change] :  	output units=KM-S; quantities code=2
 Display/Output [change] :  	default (formatted HTML)
 ```
+This outputs the x, y, z and v_x, v_y, v_z values of objects in the solar system in cartesian coordinates with the sun as origin.
 The masses and radii of the celestial bodies are from their wikipedia pages.
 
 ---------
