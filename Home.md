@@ -4,6 +4,7 @@ Welcome to the sunsistemo wiki!
 14-10-2015
 ---------
 * Added starfield background from [here](https://github.com/jeromeetienne/threex.planets/blob/master/images/galaxy_starfield.png).
+* Made the sun bright with a glow.
 
 ---------
 13-10-2015
