@@ -1,7 +1,12 @@
 Welcome to the sunsistemo wiki!
 
 ---------
-12-10-2015
+14-10-2015
+---------
+* Added starfield background from [here](https://github.com/jeromeetienne/threex.planets/blob/master/images/galaxy_starfield.png).
+
+---------
+13-10-2015
 ---------
 * Added initial conditions of the solar system. The values are at 00:00:00 on January 1st 1970. The data is from [NASA](http://ssd.jpl.nasa.gov/horizons.cgi) with the settings: 
 ```
