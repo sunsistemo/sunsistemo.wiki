@@ -42,7 +42,7 @@ The masses and radii of the celestial bodies are from their wikipedia pages.
 - Symplectic Euler integration 3-body problem
 
 ---------
-29-9-2015
+16-9-2015
 ---------
 - Decided on project name: **Sunsistemo**.
 
