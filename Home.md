@@ -52,5 +52,5 @@ The masses and radii of the celestial bodies are from their wikipedia pages.
 - Brainstorm on which project to do.
 - Think of a good name for the project.
 - Search for relevant literature.
-- Learn how to use Three.js.
-- Try out babel.js
+- Learn how to use [Three.js](http://threejs.org/).
+- Try out [babel.js](https://babeljs.io/)
