@@ -46,3 +46,9 @@ The masses and radii of the celestial bodies are from their wikipedia pages.
 - First Euler integration based 3-body problem
 
 - Symplectic Euler integration 3-body problem
+
+---------
+2-9-2015 to 28-9-2015
+---------
+- Brainstorm on which project to do.
+- Think of a good name for the project.
